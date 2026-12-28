@@ -63,7 +63,7 @@ baseline used for comparison.
 ## Quick start
 
 ```bash
-git clone https://github.com/<your-username>/ai-power-gating-soc.git
+git clone https://github.com/joshuafelix/ai-power-gating-soc.git
 cd ai-power-gating-soc
 vivado -mode batch -source scripts/create_project.tcl   # creates vivado_proj/soc_gating.xpr
 vivado vivado_proj/soc_gating.xpr                        # open it
