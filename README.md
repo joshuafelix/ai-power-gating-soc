@@ -34,6 +34,10 @@ Dynamic power from post-synthesis SAIF analysis (mW):
 | Mixed | 3 | 14 | 12 | 10 |
 | Mostly idle | 3 | 12 | 7 | 9 |
 
+<p align="center">
+  <img src="screenshots/powergraph.png" alt="SAIF analysis" width="500">
+</p>
+
 Cycles gated in the final design: mostly idle workload SRAM 91.4%, MAC 91.2%, TIMER 96.6%,
 UART 96.5% (4 sleep entries for 4 bursts). Estimated leakage saving before overhead: about 89%
 in the mostly-idle workload; net break-even needs gated blocks about 1.1x larger than this
@@ -106,6 +110,10 @@ Run `tb_soc_power` as a post-synthesis functional simulation for each `SCEN`, re
 into the synthesized design and `report_power`. The exact commands are in Appendix B of the
 report in `docs/`. SAIF files are not stored in this repository.
 
+<p align="center">
+  <img src="screenshots/power-report.png" alt="Power Report" width="500">
+</p>
+
 ## Prediction model
 
 Logistic regression trained on the Kaggle "Cloud Datacenter Workload" trace
@@ -113,6 +121,10 @@ Logistic regression trained on the Kaggle "Cloud Datacenter Workload" trace
 "idle for the next 3 windows", converted to integer weights (-144, -28, -1, -472), threshold
 -4427. Accuracy 0.928 on 3 unseen virtual machines. The notebook is in `ml/`. The dataset itself
 is not redistributed here; download it from Kaggle.
+
+<p align="center">
+  <img src="screenshots/ml-output.png" alt="ML Result" width="500">
+</p>
 
 ## License
 
